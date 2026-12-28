@@ -1,7 +1,7 @@
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="logo-light.png">
-    <img src="logo-dark.png" alt="Coevian" width="360">
+    <source media="(prefers-color-scheme: dark)" srcset="coevian-horizontal-gold.svg">
+    <img src="coevian-horizontal-navy-gold.svg" alt="Coevian" width="420">
   </picture>
 </p>
 
